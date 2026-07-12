@@ -5,6 +5,7 @@ import (
 
 	"github.com/nitinchouhan1/cloudctl/cmd/auth"
 	"github.com/nitinchouhan1/cloudctl/cmd/bucket"
+	"github.com/nitinchouhan1/cloudctl/cmd/registry"
 	"github.com/spf13/cobra"
 )
 
@@ -21,4 +22,5 @@ var rootCmd = &cobra.Command{
 func init() {
 	rootCmd.AddCommand(auth.AuthCmd)
 	rootCmd.AddCommand(bucket.BucketCmd)
+	rootCmd.AddCommand(registry.RegistryCmd)
 }
