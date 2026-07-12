@@ -6,15 +6,10 @@ var AuthCmd = &cobra.Command{
 	Use:   "auth",
 	Short: "Manage authentication",
 	Long: `Manage authentication for cloud providers.
+	Examples:
 
-Examples:
-
-  cloudctl auth login aws
-  cloudctl auth login gcp
-
-  cloudctl auth current
-
-  cloudctl auth switch aws
+	cloudctl auth login aws
+	cloudctl auth login gcp
 `,
 }
 
